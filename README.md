@@ -38,9 +38,12 @@ autopsia-da-venda/
 | Termos de uso e política de privacidade | `config.js` → `legal` |
 | Contato de suporte | `config.js` → `suporte` |
 | IDs de tracking | `config.js` → `tracking` |
-| Apontar o domínio caioxwolf.com | DNS do registrador + Settings → Pages no GitHub (o `<head>` já usa https://caioxwolf.com/) |
 
 ## Publicação
+
+No ar em **https://caioxwolf.com** (GitHub Pages, repositório `caioba-xwolf/caioxwolf.com`, branch `main`). Qualquer push na `main` publica em ~1 minuto. O arquivo `CNAME` mantém o domínio — não apague.
+
+### Publicação manual (outra hospedagem)
 
 1. Checkout já configurado (Kiwify). Preencha os links legais, se necessário.
 2. Envie a pasta `autopsia-da-venda/` inteira para a hospedagem.
