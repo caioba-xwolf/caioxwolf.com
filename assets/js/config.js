@@ -1,0 +1,44 @@
+/* =====================================================================
+   AUTÓPSIA DA VENDA — CONFIGURAÇÕES COMERCIAIS
+   ---------------------------------------------------------------------
+   ÚNICO arquivo para preço, prazo, checkout, contatos, links legais e
+   tracking. Campos vazios não aparecem na página (o checkout vazio
+   mostra um aviso [PENDENTE] abaixo do botão).
+   ===================================================================== */
+window.AUTOPSIA_CONFIG = {
+
+  /* PREÇO — número em reais. 197 -> "R$ 197,00" (todos os pontos da página). */
+  preco: 197,
+
+  /* Data-limite do preço de lançamento, como aparece no texto da oferta. */
+  prazoLancamento: "28/12",
+
+  /* CHECKOUT — URL completa. UTMs / fbclid / gclid / src / sck da visita
+     são anexados automaticamente.                                      */
+  checkoutUrl: "https://pay.kiwify.com.br/1GxDC9z",
+
+  instagram: {
+    handle: "@caioxwolf",
+    url: "https://www.instagram.com/caioxwolf/"
+  },
+
+  /* Rodapé: aparecem só se preenchidos. */
+  suporte: {
+    email: "",    // [PENDENTE]
+    whatsapp: ""  // [PENDENTE] só números, com DDI. ex.: "5511999999999"
+  },
+  legal: {
+    termosUrl: "",       // [PENDENTE] Termos de uso
+    privacidadeUrl: "",  // [PENDENTE] Política de privacidade
+    documento: ""        // [PENDENTE] ex.: CNPJ/CPF do vendedor, se exigido
+  },
+
+  /* TRACKING — só com IDs reais. Vazio = nada é carregado. */
+  tracking: {
+    metaPixelId: "",
+    ga4MeasurementId: "",
+    gtmId: ""
+  },
+
+  parametrosPreservados: ["fbclid", "gclid", "ttclid", "src", "sck", "xcod", "ref"]
+};
