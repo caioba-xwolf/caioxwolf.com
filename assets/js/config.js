@@ -11,7 +11,7 @@ window.AUTOPSIA_CONFIG = {
   preco: 197,
 
   /* Data-limite do preço de lançamento, como aparece no texto da oferta. */
-  prazoLancamento: "28/12",
+  prazoLancamento: "30/12",
 
   /* CHECKOUT — URL completa. UTMs / fbclid / gclid / src / sck da visita
      são anexados automaticamente.                                      */
