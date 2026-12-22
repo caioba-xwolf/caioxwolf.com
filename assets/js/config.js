@@ -7,15 +7,15 @@
    ===================================================================== */
 window.AUTOPSIA_CONFIG = {
 
-  /* PREÇO — número em reais. 197 -> "R$ 197,00" (todos os pontos da página). */
-  preco: 197,
+  /* PREÇO — número em reais. 97 -> "R$ 97,00" (todos os pontos da página). */
+  preco: 97,
 
   /* Data-limite do preço de lançamento, como aparece no texto da oferta. */
-  prazoLancamento: "30/12",
+  prazoLancamento: "25/12",
 
   /* CHECKOUT — URL completa. UTMs / fbclid / gclid / src / sck da visita
      são anexados automaticamente.                                      */
-  checkoutUrl: "https://pay.kiwify.com.br/1GxDC9z",
+  checkoutUrl: "https://pay.kiwify.com.br/t8FR9ZJ",
 
   instagram: {
     handle: "@caioxwolf",

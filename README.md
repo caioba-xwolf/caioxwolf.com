@@ -25,8 +25,8 @@ autopsia-da-venda/
 
 ## Configuração (`assets/js/config.js`)
 
-- `preco: 197` → aparece como **R$ 197,00** na oferta e abaixo dos dois botões.
-- `prazoLancamento: "30/12"` → data no texto da oferta.
+- `preco: 97` → aparece como **R$ 97,00** na oferta e abaixo dos dois botões.
+- `prazoLancamento: "25/12"` → data no texto da oferta.
 - `checkoutUrl` → destino dos dois botões verdes. UTMs, `fbclid`, `gclid`, `src`, `sck`, `xcod` e `ref` da visita são guardados na sessão e anexados ao link. Enquanto estiver vazio, aparece um aviso [PENDENTE] abaixo do botão da oferta.
 - `legal.termosUrl`, `legal.privacidadeUrl`, `legal.documento`, `suporte` → aparecem no rodapé só quando preenchidos.
 - `tracking` (Meta Pixel, GA4, GTM) → só carregam com IDs reais. Eventos: `PageView`, `ViewContent`, `InitiateCheckout` (clique no botão).
