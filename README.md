@@ -29,7 +29,7 @@ autopsia-da-venda/
 - `prazoLancamento: "25/12"` → data no texto da oferta.
 - `checkoutUrl` → destino dos dois botões verdes. UTMs, `fbclid`, `gclid`, `src`, `sck`, `xcod` e `ref` da visita são guardados na sessão e anexados ao link. Enquanto estiver vazio, aparece um aviso [PENDENTE] abaixo do botão da oferta.
 - `legal.termosUrl`, `legal.privacidadeUrl`, `legal.documento`, `suporte` → aparecem no rodapé só quando preenchidos.
-- `tracking` (Meta Pixel, GA4, GTM) → só carregam com IDs reais. Eventos: `PageView`, `ViewContent`, `InitiateCheckout` (clique no botão).
+- `tracking` (Meta Pixel, GA4, GTM) → só carregam com IDs reais. Eventos: `PageView`, `ViewContent`, `InitiateCheckout` (clique no botão). O ID do Pixel também está no `<noscript>` do `index.html`: ao trocar, mude nos dois.
 
 ## Pendências
 
@@ -37,7 +37,7 @@ autopsia-da-venda/
 |---|---|
 | Termos de uso e política de privacidade | `config.js` → `legal` |
 | Contato de suporte | `config.js` → `suporte` |
-| IDs de tracking | `config.js` → `tracking` |
+| IDs de GA4 e GTM (o Meta Pixel já está ativo) | `config.js` → `tracking` |
 
 ## Publicação
 

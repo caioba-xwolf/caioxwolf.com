@@ -35,7 +35,7 @@ window.AUTOPSIA_CONFIG = {
 
   /* TRACKING — só com IDs reais. Vazio = nada é carregado. */
   tracking: {
-    metaPixelId: "",
+    metaPixelId: "1940808966913828",
     ga4MeasurementId: "",
     gtmId: ""
   },
